@@ -1,4 +1,4 @@
-# AdMob app-ads.txt — yayıncı kimliğinizi (pub-XXXXXXXXXXXXXXXX) AdMob → Apps → app-ads.txt sekmesindeki satırla değiştirin.
-# Bu dosya, Play mağaza kaydındaki "Website" alanının KÖK alan adında yayınlanmalıdır: https://<alan-adiniz>/app-ads.txt
-# Örnek satır (yorumu kaldırıp kendi pub kimliğinizi yazın):
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# AdMob app-ads.txt — Tiles Match – Block Puzzle (yayıncı: pub-8508401599010505)
+# NOT: app-ads.txt kök alan adında yayınlanmalıdır → https://hesabilisim.github.io/app-ads.txt
+# (hesabilisim/hesabilisim.github.io deposunda yayında). Bu kopya yalnızca yedektir.
+google.com, pub-8508401599010505, DIRECT, f08c47fec0942fa0
